@@ -36,34 +36,6 @@ My goal is to converge **Data Engineering** with **Robust System Security** to b
 
 ---
 
-## 🚀 Highlighted Projects
-
-### 🌐 [Terylene Decentralized Device Orchestration Framework](https://github.com/tcpfin-dev)
-* **Tech Stack:** Go (Golang), Gin, ZeroMQ
-* Architected a decentralized, fault-tolerant IoT orchestration framework capable of managing **100k+ concurrent connections** to simulate large-scale IoT networks.
-* Engineered a high-performance communication layer utilizing ZeroMQ with duplex heartbeat monitoring and connection deduplication for partition tolerance.
-
-### 👁️ [Deadeye | Agent-Powered Maintenance & Prediction System](https://github.com/tcpfin-dev)
-* **Tech Stack:** LangChain, Python, Flask, Telemetry Streams
-* Engineered a smart agentic system using LangChain to automate anomaly detection, employing autonomous agents to perform live root-cause analysis on complex telemetry data.
-* Developed a predictive maintenance pipeline integrating historical data trends with live sensor streams to forecast hardware failures proactively.
-
-### 💡 [Smart Lighting & Environmental IoT System](https://github.com/tcpfin-dev)
-* **Tech Stack:** Arduino (C++), Raspberry Pi (Python), Adafruit IO
-* Developed a dual-platform IoT architecture to monitor environmental conditions for health-sensitive environments.
-* Structured robust device-to-device communication layers and established live telemetry pipelines to cloud dashboards for real-time monitoring.
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tcpfin-dev&show_icons=true&theme=radial&rank_icon=github&count_private=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tcpfin-dev&layout=compact&theme=radial" alt="Top Languages" width="48%" />
-</p>
-
----
-
 ## 📜 Certifications
 * **Microsoft Certified: Azure AI Fundamentals (AI-900)**
 
